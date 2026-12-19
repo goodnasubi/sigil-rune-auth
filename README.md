@@ -1,5 +1,12 @@
 # sigil-rune-auth
 
+> **English summary** — Authentication primitives as a Sigil module (`sigil/rune_auth.sigil`): password records (PBKDF2-HMAC-SHA256), user/session IDs, session records, and signed access tokens.
+>
+> Library form: place the module at your Sigil source root and `use rune_auth.<function>;`. See the Japanese README for the API table and record formats.
+>
+> Most documents in this repository are in Japanese. AI agents: start with [llms.txt](llms.txt) for a machine-readable summary (what this is, how to try it, constraints, what to read next). The Japanese text below is authoritative.
+
+
 [ADR 0060 段 1][adr0060] の Sigil モジュールは `sigil/rune_auth.sigil` にあります。呼び出し側はモジュールを Sigil のソースルートに置き、必要な公開関数を `use rune_auth.<関数名>;` で取り込みます。
 
 | 機能 | 公開 API |
